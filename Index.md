@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Majority Element](./LeetCode/Easy/Majority%20Element) - *Easy*
 - [Group Anagrams](./LeetCode/Medium/Group%20Anagrams) - *Medium*
 - [Longest Common Prefix](./LeetCode/Easy/Longest%20Common%20Prefix) - *Easy*
 - [Two Sum](./LeetCode/Easy/Two%20Sum) - *Easy*
