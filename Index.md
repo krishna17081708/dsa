@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Design HashMap](./LeetCode/Easy/Design%20HashMap) - *Easy*
 - [Design HashSet](./LeetCode/Easy/Design%20HashSet) - *Easy*
 - [Majority Element](./LeetCode/Easy/Majority%20Element) - *Easy*
 - [Group Anagrams](./LeetCode/Medium/Group%20Anagrams) - *Medium*
