@@ -8,11 +8,12 @@
 | **Solved On** | December 31, 2026 |
 | **Link** | [View Problem](https://leetcode.com/problems/sort-colors/) |
 | **Runtime** | 0 ms |
-| **Memory** | 43.5 MB |
+| **Memory** | 43.3 MB |
 
 ## Approach
 
-just count the freq of each noumber
+use it doing dutch national flag algorithm
+
 
 ## Problem Description
 
