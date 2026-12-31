@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Sort Colors](./LeetCode/Medium/Sort%20Colors) - *Medium*
 - [Sort an Array](./LeetCode/Medium/Sort%20an%20Array) - *Medium*
 - [Design HashMap](./LeetCode/Easy/Design%20HashMap) - *Easy*
 - [Design HashSet](./LeetCode/Easy/Design%20HashSet) - *Easy*
