@@ -18,3 +18,6 @@ All solved problems organized by pattern/category.
 
 ## Two Pointers
 - [Remove Element](./LeetCode/Easy/Remove%20Element) - *Easy*
+
+## Heap / Priority Queue
+- [Top K Frequent Elements](./LeetCode/Medium/Top%20K%20Frequent%20Elements) - *Medium*
